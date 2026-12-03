@@ -7,7 +7,7 @@ plugins {
 
 android {
     namespace "com.example.resid_saz"
-    compileSdkVersion 33
+    compileSdkVersion 36
     ndkVersion flutter.ndkVersion
 
     compileOptions {
