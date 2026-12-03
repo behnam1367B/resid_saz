@@ -28,7 +28,7 @@ class ReceiptScreen extends StatelessWidget {
               onPressed: () async {
                 if (Platform.isAndroid || Platform.isIOS) {
                   await Permission.manageExternalStorage.request();
-                  ImageGallerySaver.saveImage(
+                  ImageGallerySaverPlus.saveImage(
                     image,
                     name: '${createRandomID()}.png',
                   );
