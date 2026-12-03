@@ -117,7 +117,7 @@ class _HomeScreenState extends State<HomeScreen> {
                       const SizedBox(width: 10),
                       ElevatedButton(
                         onPressed: () async {
-                          time = await showPersianTimePicker(
+                          time = await showTimePicker(
                             context: context,
                             initialTime: TimeOfDay.now(),
                           );
