@@ -78,6 +78,12 @@ class Receipt(object):
         self.draw.text((x, y), text, font=font, fill=fill, direction="ltr")
 
     def make(self):
+               self.centerText(
+    35,
+    'نمونه - صرفاً جهت آزمایش',
+    font=self.extra_bold(36),
+    fill='#d32f2f'
+)
         self.centerText(210, self.receiver, font=self.bold(28), fill="#283130")
         self.centerText(245, eng2fa(self.receiverCard),
                         font=self.medium(26), fill='#7f9797')
