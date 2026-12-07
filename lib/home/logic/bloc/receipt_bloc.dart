@@ -1,4 +1,4 @@
-
+import 'dart:typed_data';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:resid_saz/constants/model/receipt.dart';
 import 'package:resid_saz/constants/utils/receipt_generator.dart';
