@@ -5,8 +5,6 @@ import 'package:persian_datetime_picker/persian_datetime_picker.dart';
 import 'package:resid_saz/constants/model/receipt.dart';
 import 'package:resid_saz/constants/utils/random.dart';
 import 'package:resid_saz/home/logic/bloc/receipt_bloc.dart';
-import 'package:resid_saz/home/widget/address_dialog.dart';
-
 class HomeScreen extends StatefulWidget {
   const HomeScreen({super.key});
 
@@ -35,16 +33,7 @@ class _HomeScreenState extends State<HomeScreen> {
 
   @override
   Widget build(BuildContext context) {
-    return Scaffold(
-      floatingActionButton: FloatingActionButton.small(
-        onPressed: () {
-          showDialog(
-            context: context,
-            builder: (context) => const AddressDialog(),
-          );
-        },
-        child: const Icon(Icons.wifi),
-      ),
+    return Scaffold(   
       body: BlocListener<ReceiptBloc, ReceiptState>(
         listener: (context, state) {
           if (state is ReceiptError) {
