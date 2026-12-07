@@ -1,16 +1,13 @@
+
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
-import 'package:resid_saz/constants/api/api.dart';
 import 'package:resid_saz/constants/router/router.dart';
 import 'package:flutter_localizations/flutter_localizations.dart';
 import 'package:resid_saz/home/logic/bloc/receipt_bloc.dart';
-import 'package:shared_preferences/shared_preferences.dart';
 
-void main(List<String> args) {
+void main() {
   WidgetsFlutterBinding.ensureInitialized();
-  SharedPreferences.getInstance().then(
-    (value) => dio.options.baseUrl = value.getString('address') ?? '',
-  );
+
   runApp(
     BlocProvider<ReceiptBloc>(
       create: (context) => ReceiptBloc(),
